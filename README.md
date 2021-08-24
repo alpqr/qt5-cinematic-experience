@@ -3,9 +3,11 @@ Qt 6, the new QRhi-based rendering path of Qt Quick, and CMake.
 Everything, including shader effects and particles are expected to
 be functional regardless of running on Vulkan, Metal, D3D11 or OpenGL.
 
-As Qt 6.0 (dev branch of qtbase, qtdeclarative, qtshadertools) is work
-in progress at the time of writing, there is no guarantee everything will
-work as-is.
+Requires Qt 6.2.
+
+For Qt 6.1, the PREFIX in qt6_add_shaders in CMakeLists should say
+"/shaders" instead of "/" (the CMake APIs are not stable before 6.2
+and so such breaking changes can still occur)
 
 
 

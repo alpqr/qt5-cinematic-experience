@@ -101,7 +101,7 @@ qt6_add_shaders(qt5-cinematic-experience "cinematic-shaders"
     PRECOMPILE
     OPTIMIZED
     PREFIX
-        "/shaders"
+        "/"
     FILES
         "shaders/button.frag"
         "shaders/curtain.vert"
