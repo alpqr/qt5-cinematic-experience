@@ -44,13 +44,15 @@ Item {
                 "Software";
             else if (GraphicsInfo.api === GraphicsInfo.OpenVG)
                 "OpenVG";
-            else if (GraphicsInfo.api === GraphicsInfo.OpenGLRhi)
+            else if (GraphicsInfo.api === GraphicsInfo.OpenGL)
                 "OpenGL on QRhi";
-            else if (GraphicsInfo.api === GraphicsInfo.Direct3D11Rhi)
+            else if (GraphicsInfo.api === GraphicsInfo.Direct3D11)
                 "D3D11 on QRhi";
-            else if (GraphicsInfo.api === GraphicsInfo.VulkanRhi)
+            else if (GraphicsInfo.api === GraphicsInfo.Direct3D12)
+                "D3D12 on QRhi";
+            else if (GraphicsInfo.api === GraphicsInfo.Vulkan)
                 "Vulkan on QRhi";
-            else if (GraphicsInfo.api === GraphicsInfo.MetalRhi)
+            else if (GraphicsInfo.api === GraphicsInfo.Metal)
                 "Metal on QRhi";
             else if (GraphicsInfo.api === GraphicsInfo.Null)
                 "Null on QRhi";
