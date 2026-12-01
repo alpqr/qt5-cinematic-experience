@@ -88,6 +88,7 @@ Item {
 
     Text {
         id: buttonTextItem
+        textFormat: Text.PlainText
         anchors.centerIn: parent
         color: "#000000"
         font.pixelSize: 28

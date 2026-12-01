@@ -1,20 +1,24 @@
 #include <QGuiApplication>
 #include <QQuickView>
 #include <QQuickItem>
+#include <QStringList>
+#include <QSurfaceFormat>
 
 int main(int argc, char* argv[])
 {
-    QGuiApplication app(argc,argv);
+    QGuiApplication app(argc, argv);
+    const QStringList args = app.arguments().mid(1);
+    const bool fullscreen = args.contains(QLatin1String("--fullscreen"), Qt::CaseInsensitive);
+
     QQuickView view;
+    if (args.contains(QLatin1String("--multisample"), Qt::CaseInsensitive)) {
+        QSurfaceFormat format = view.requestedFormat();
+        format.setSamples(4);
+        view.setFormat(format);
+    }
     view.setResizeMode(QQuickView::SizeRootObjectToView);
     view.setSource(QUrl(QStringLiteral("qrc:/main.qml")));
 
-    bool fullscreen = false;
-    if (argc > 1) {
-        const QString arg = QString::fromLatin1(argv[1]).toLower();
-        if (arg == QLatin1String("--fullscreen"))
-            fullscreen = true;
-    }
     if (fullscreen)
         view.showFullScreen();
     else

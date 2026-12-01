@@ -109,6 +109,7 @@ Item {
                 wrapMode: Text.WordWrap
                 color: "#ffffff"
                 font.pixelSize: text.length < 12 ? settings.fontL  : settings.fontMM
+                textFormat: Text.PlainText
                 text: root.name
             }
             Text {
@@ -117,6 +118,7 @@ Item {
                 wrapMode: Text.WordWrap
                 color: "#ffffff"
                 font.pixelSize: settings.fontS
+                textFormat: Text.RichText
                 text: "<b>Published:</b> " + root.year
             }
             Text {
@@ -125,6 +127,7 @@ Item {
                 wrapMode: Text.WordWrap
                 color: "#ffffff"
                 font.pixelSize: settings.fontS
+                textFormat: Text.RichText
                 text: "<b>Director:</b> " + root.director
             }
             Text {
@@ -133,6 +136,7 @@ Item {
                 wrapMode: Text.WordWrap
                 color: "#ffffff"
                 font.pixelSize: settings.fontS
+                textFormat: Text.RichText
                 text: "<b>Cast:</b> " + root.cast
             }
         }
@@ -153,6 +157,7 @@ Item {
             wrapMode: Text.WordWrap
             color: "#ffffff"
             font.pixelSize: settings.fontM
+            textFormat: Text.RichText
             text: "<b>Description:</b> " + root.overview
         }
     }

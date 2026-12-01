@@ -5,6 +5,9 @@ be functional regardless of running on Vulkan, Metal, D3D11 or OpenGL.
 
 Requires Qt 6.2.
 
+MSAA is off by default. Pass `--multisample` to request 4x MSAA.
+You can combine it with `--fullscreen` in either order.
+
 For Qt 6.1, the PREFIX in qt6_add_shaders in CMakeLists should say
 "/shaders" instead of "/" (the CMake APIs are not stable before 6.2
 and so such breaking changes can still occur)

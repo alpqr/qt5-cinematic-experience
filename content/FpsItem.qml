@@ -28,6 +28,7 @@ Item {
         style: Text.Outline
         styleColor: "#606060"
         font.pixelSize: 28
+        textFormat: Text.PlainText
         text: root.fps + " fps"
     }
 
@@ -39,6 +40,7 @@ Item {
         styleColor: "#606060"
         font.pixelSize: 28
         property int api: GraphicsInfo.api
+        textFormat: Text.PlainText
         text: {
             if (GraphicsInfo.api === GraphicsInfo.Software)
                 "Software";

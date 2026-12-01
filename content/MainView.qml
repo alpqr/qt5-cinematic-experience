@@ -67,6 +67,7 @@ Item {
             width: 180 + parent.width * 0.25
             wrapMode: Text.WordWrap
             horizontalAlignment: Text.AlignHCenter
+            textFormat: Text.PlainText
             text: listView.currentIndex+1 + ". " + listView.currentItem.name
             color: "#ffffff"
             style: Text.Outline

@@ -39,6 +39,7 @@ Item {
 
     Text {
         id: textItem
+        textFormat: Text.PlainText
         anchors.verticalCenter: parent.verticalCenter
         anchors.left: parent.left
         anchors.leftMargin: 22
@@ -120,6 +121,7 @@ Item {
             color: "#000000"
             font.pixelSize: 18
             font.bold: true
+            textFormat: Text.PlainText
             text: textOn
         }
         Text {
@@ -129,6 +131,7 @@ Item {
             color: "#ffffff"
             font.pixelSize: 18
             font.bold: true
+            textFormat: Text.PlainText
             text: textOff
         }
 

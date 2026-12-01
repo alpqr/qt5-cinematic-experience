@@ -208,6 +208,7 @@ Item {
                     horizontalAlignment: Text.AlignHCenter
                     color: "#909090"
                     font.pixelSize: settings.fontXS
+                    textFormat: Text.PlainText
                     text: "Copyright 2012 QUIt Coding. Reuse sources freely."
                 }
             }

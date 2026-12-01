@@ -27,6 +27,7 @@ Item {
         anchors.verticalCenter: ratingImageItem.verticalCenter
         color: "#ffffff"
         font.pixelSize: settings.fontM
+        textFormat: Text.PlainText
         text: "(" + rating.toFixed(1) + ")"
     }
 }

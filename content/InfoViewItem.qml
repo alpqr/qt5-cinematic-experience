@@ -18,6 +18,7 @@ Item {
 
     Text {
         id: textItem
+        textFormat: Text.RichText
         width: parent.width - imageItem.width - 40
         x: root.switchedLayout ? parent.width - width - 16 : 16
         y: 8
